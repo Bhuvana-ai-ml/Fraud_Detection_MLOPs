@@ -16,6 +16,14 @@ MODEL_PATH = BASE_DIR / "models" / "fraud_detector.pkl"
 TEMPLATES_DIR = BASE_DIR / "templates"
 STATIC_DIR = BASE_DIR / "static"
 
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def home():
+    return {"message": "API is running"}
+    
 # -----------------------------
 # Load trained artifacts
 # -----------------------------
