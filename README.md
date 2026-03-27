@@ -177,3 +177,4 @@ Focused on building production-grade, business-aware ML systems
 MIT License
 ## Architecture
 - Data -> Training -> MLflow Logging -> Evaluation
+# Fraud_Detection_MLOPs
