@@ -1,5 +1,9 @@
 # 🚀 Real-Time Fraud Detection MLOps Pipeline
 
+# 🚀 Live Demo
+
+🔗 https://fraud-detection-mlops-5j2y.onrender.com
+
 ## 📌 Project Overview
 
 This project implements a **real-world fraud detection pipeline** where model decisions are driven by **business cost**, not just accuracy.
